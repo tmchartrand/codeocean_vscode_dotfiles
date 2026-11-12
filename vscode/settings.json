@@ -172,4 +172,5 @@
             "approveResponse": false
         }
     },
+    "githubLocalActions.actCommand": "gh act",
 }
