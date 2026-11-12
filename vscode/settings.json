@@ -85,7 +85,8 @@
     "security.workspace.trust.untrustedFiles": "open",
     "settingsSync.ignoredExtensions": [
         "eamodio.gitlens",
-        "ms-vscode.js-debug-companion"
+        "ms-vscode.js-debug-companion",
+        "sanjulaganepola.github-local-actions"
     ],
     "settingsSync.ignoredSettings": [
         "update.mode"
