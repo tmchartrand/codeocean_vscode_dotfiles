@@ -152,7 +152,11 @@
     "terminal.integrated.fontFamily": "monospace",
     "window.zoomLevel": 0.5,
     "chat.agent.sandbox.enabled": "on",
-    "chat.agent.sandbox.fileSystem.userConfiguredPaths": {},
+    "chat.agent.sandbox.fileSystem.userConfiguredPaths": {
+        "readonlyPaths": [
+            "/run/docker.sock"
+        ]
+    },
     "github.copilot.enable": {
         "markdown": true
     },
