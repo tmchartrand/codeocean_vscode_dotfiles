@@ -179,4 +179,5 @@
     },
     "githubLocalActions.actCommand": "gh act",
     "git.blame.editorDecoration.enabled": true,
+    "chat.agentHost.remoteConnections": "githubEnvironment",
 }
